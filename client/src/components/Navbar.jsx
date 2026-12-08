@@ -14,7 +14,13 @@ function Navbar() {
     <header className="navbar">
       <div className="navbar-inner">
         <NavLink to="/" className="brand">
-          <span className="brand-badge">T</span>
+          <img
+            src="/favicon.svg"
+            alt=""
+            width="32"
+            height="32"
+            style={{ borderRadius: "8px" }}
+          />
           <span>Testify</span>
         </NavLink>
 
