@@ -6,7 +6,9 @@ import Signup from "./components/Signup";
 import { AuthProvider } from "./context/AuthContext";
 import { useAuth } from "./context/useAuth";
 import AdminDashboard from "./pages/AdminDashboard";
+import ResultsPage from "./pages/ResultsPage";
 import StudentDashboard from "./pages/StudentDashboard";
+import TestPage from "./pages/TestPage";
 
 function HomeRedirect() {
   const { isAuthenticated, user } = useAuth();
@@ -63,6 +65,22 @@ function App() {
               element={
                 <ProtectedRoute allowedRoles={["student"]}>
                   <StudentDashboard />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/test/:attemptId"
+              element={
+                <ProtectedRoute allowedRoles={["student"]}>
+                  <TestPage />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/results/:attemptId"
+              element={
+                <ProtectedRoute allowedRoles={["student"]}>
+                  <ResultsPage />
                 </ProtectedRoute>
               }
             />

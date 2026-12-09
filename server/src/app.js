@@ -2,6 +2,7 @@ import cors from "cors";
 import express from "express";
 import mongoose from "mongoose";
 import authRoutes from "./routes/authRoutes.js";
+import attemptRoutes from "./routes/attemptRoutes.js";
 import questionRoutes from "./routes/questionRoutes.js";
 
 const app = express();
@@ -39,6 +40,7 @@ app.get("/api/health", (_req, res) => {
 
 app.use("/api/auth", authRoutes);
 app.use("/api/questions", questionRoutes);
+app.use("/api/attempts", attemptRoutes);
 
 app.use((_req, res) => {
   res.status(404).json({ message: "Route not found" });
