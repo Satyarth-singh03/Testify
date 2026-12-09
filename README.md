@@ -4,8 +4,8 @@ Testify is a full-stack MERN (MongoDB, Express.js, React, Node.js) online MCQ as
 
 ## Live Demo
 
-- **Frontend (Vercel):** `https://<your-vercel-app>.vercel.app` *(update after deployment)*
-- **Backend API (Render):** `https://<your-render-service>.onrender.com/api/health` *(update after deployment)*
+- **Frontend (Vercel):** https://testify-rose-three.vercel.app
+- **Backend API (Render):** https://testify-o37q.onrender.com/api/health
 
 ## Demo Credentials
 
